@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0D0D0D"
+    android:paddingStart="26dp"
+    android:paddingEnd="26dp"
+    android:paddingTop="42dp"
+    android:paddingBottom="32dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- HEADER -->
+        <TextView
+            android:id="@+id/tv_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Link Your RFID Wristband"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.01"
+            android:layout_marginBottom="10dp" />
+
+        <!-- SUBTITLE -->
+        <TextView
+            android:id="@+id/tv_subtext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your RFID UID helps MahaSaathi identify you securely during the event and unlocks personalized features."
+            android:textColor="#C2C2C2"
+            android:fontFamily="sans-serif"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- INPUT FIELD -->
+        <EditText
+            android:id="@+id/et_uid"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="RFID UID (printed on your wristband)"
+            android:padding="16dp"
+            android:inputType="textCapCharacters"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8F8F8F"
+            android:background="@drawable/input_dark_glow"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="24dp" />
+
+        <!-- PROGRESS BAR -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            android:layout_marginBottom="20dp" />
+
+        <!-- SUBMIT BUTTON -->
+        <Button
+            android:id="@+id/btn_save_uid"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Verify and Continue"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"
+            android:backgroundTint="#6A5BFF"
+            android:elevation="0dp"
+            android:layout_marginBottom="28dp"
+            android:letterSpacing="0.01" />
+
+        <!-- PRIVACY BOX -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/privacy_box_dark"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Privacy and Security"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Your UID is encrypted and stored securely.\n• Used only for event identification.\n• Never shared with third parties.\n• You may update or unlink it anytime."
+                android:textColor="#C1C1C1"
+                android:textSize="14sp"
+                android:lineSpacingExtra="6dp"
+                android:fontFamily="sans-serif-light" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

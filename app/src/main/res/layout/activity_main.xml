@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#0D0D0D">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/app_logo"
+        android:layout_width="95dp"
+        android:layout_height="95dp"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:contentDescription="Logo" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MahaSaathi"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="26sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/et_username"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:padding="16dp"
+        android:hint="Email"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#909090"
+        android:background="@drawable/input_dark_bg"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="14dp" />
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:padding="16dp"
+        android:hint="Password"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#909090"
+        android:background="@drawable/input_dark_bg"
+        android:inputType="textPassword"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Forgot password -->
+    <TextView
+        android:id="@+id/tv_forgot_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Forgot Password?"
+        android:textColor="#B0AFFF"
+        android:textSize="14sp"
+        android:layout_gravity="end"
+        android:layout_marginBottom="22dp" />
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Login"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#5A4CFF"
+        android:layout_marginBottom="26dp" />
+
+    <!-- Signup -->
+    <TextView
+        android:id="@+id/tv_signup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Don't have an account? Sign up"
+        android:textColor="#B0AFFF"
+        android:textSize="15sp"
+        android:layout_marginBottom="18dp" />
+
+</LinearLayout>

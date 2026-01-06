@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0D0D0D"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tv_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Join MahaSaathi and be part of the connected community"
+            android:textColor="#B0B0B0"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="26dp" />
+
+        <!-- NAME -->
+        <EditText
+            android:id="@+id/et_name"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Full Name"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#7E7E7E"
+            android:background="@drawable/input_dark_glow"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp" />
+
+        <!-- EMAIL -->
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Email Address"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#7E7E7E"
+            android:background="@drawable/input_dark_glow"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp" />
+
+        <!-- PASSWORD -->
+        <EditText
+            android:id="@+id/et_password"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Password (min 6 characters)"
+            android:padding="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#7E7E7E"
+            android:background="@drawable/input_dark_glow"
+            android:inputType="textPassword"
+            android:layout_marginBottom="22dp" />
+
+        <!-- SIGN UP BUTTON -->
+        <Button
+            android:id="@+id/btn_signup"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Sign Up"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            android:backgroundTint="#6A5BFF"
+            android:layout_marginBottom="18dp"
+            android:elevation="0dp" />
+
+        <!-- Divider -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account?"
+            android:textColor="#AFAFAF"
+            android:textSize="14sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- LOGIN REDIRECT -->
+        <Button
+            android:id="@+id/btn_goto_login"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Login Here"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#6A5BFF"
+            android:elevation="0dp" />
+
+    </LinearLayout>
+</ScrollView>

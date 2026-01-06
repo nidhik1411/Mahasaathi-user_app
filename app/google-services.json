@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "149518492405",
+    "project_id": "mahasaathi-userside",
+    "storage_bucket": "mahasaathi-userside.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149518492405:android:6ba2f229878df468e5dbbc",
+        "android_client_info": {
+          "package_name": "com.nidhi.mahasaathi_userside"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApsBhokVKG7cFWsBDYQlP3cIiVRsmQetg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

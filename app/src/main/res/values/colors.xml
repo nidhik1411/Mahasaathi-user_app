@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <!-- Dark surface used by cards -->
+        <color name="bgCard">#1A1A1A</color>
+
+        <!-- Your purple accent -->
+        <color name="purpleAccent">#6A5BFF</color>
+
+        <color name="textDim">#BFBFBF</color>
+        <color name="bgDark">#0D0D0D</color>
+
+
+</resources>
